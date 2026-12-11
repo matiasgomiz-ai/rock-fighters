@@ -21,3 +21,9 @@ Prototipo independiente de lucha arcade 2D inspirado en la historia del rock. Pr
 
 ## Alcance futuro
 Modo arcade, escenarios inspirados en conciertos históricos, Highway to Hell y un santuario final de leyendas del rock. No incluye música comercial sin licencia. Revisar derechos de imagen y marcas antes de distribuir o monetizar públicamente.
+
+## Progreso 0.3 — Combat Lab
+
+La versión local 0.3 incorpora ocho nuevas poses por luchador, preparación/impacto/recuperación de ataques, barrida, golpes aéreos, bloqueo bajo, derribo y recuperación, partículas ambientales y Gamepad API. Se mantiene Canvas 2D; Phaser aún no está integrado. Verificación en Chromium: golpe normal, barrida y recuperación, patada aérea, bloqueo bajo y joystick simulado, sin errores JavaScript. Hardware de mando y móviles pendientes de prueba física.
+
+El HTML autónomo y el ZIP completo se entregaron en el chat; no están todavía subidos a este repositorio. El repositorio sigue siendo documentación y módulo auxiliar, no una versión publicada del juego.
