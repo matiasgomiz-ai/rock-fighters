@@ -33,3 +33,6 @@ Versión local: golpes fuertes, uppercut, barridas, proyectil con comando direcc
 
 ## 0.5 — Let's Rock!
 Versión local: identidad gráfica arcade metal, inicio LET’S ROCK! y KO animados, pausa con lista de técnicas (P/Start), anillos de impacto, aura y estela de proyectiles, CPU con retardo de reacción y técnicas especiales. Conserva sprites y controles 0.4. Pruebas Chromium de regresión y presentación aprobadas, sin errores JS observados. Mando físico, balance, audio completo, migración a Phaser y animaciones exclusivas pendientes. El HTML y ZIP completos se entregaron por el chat; este repositorio aún contiene documentación y un módulo auxiliar, no el juego desplegable.
+
+## 0.6 — The Beast Awakens
+Versión local jugable: Bruce Dickinson, escenario gótico con Eddie, selección de rival independiente y persistente, atributos y tiempos diferenciados por luchador, Sonic Scream / Trooper Charge / Eddie Rising, nombres de técnicas dinámicos y pose de victoria de Bruce. Pruebas Chromium de regresión y del nuevo luchador aprobadas; gatillos simulados, mando físico pendiente para 0.6. Bruce repite algunas poses de caminata y su caída es provisional. Canvas 2D, audio completo pendiente. El código y los gráficos completos siguen en el ZIP entregado en el chat; este repositorio no es todavía una publicación jugable.
