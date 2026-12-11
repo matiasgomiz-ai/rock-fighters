@@ -27,3 +27,9 @@ Modo arcade, escenarios inspirados en conciertos históricos, Highway to Hell y 
 La versión local 0.3 incorpora ocho nuevas poses por luchador, preparación/impacto/recuperación de ataques, barrida, golpes aéreos, bloqueo bajo, derribo y recuperación, partículas ambientales y Gamepad API. Se mantiene Canvas 2D; Phaser aún no está integrado. Verificación en Chromium: golpe normal, barrida y recuperación, patada aérea, bloqueo bajo y joystick simulado, sin errores JavaScript. Hardware de mando y móviles pendientes de prueba física.
 
 El HTML autónomo y el ZIP completo se entregaron en el chat; no están todavía subidos a este repositorio. El repositorio sigue siendo documentación y módulo auxiliar, no una versión publicada del juego.
+
+## 0.4 — Special Moves
+Versión local: golpes fuertes, uppercut, barridas, proyectil con comando direccional (25%), embestida (35%), súper (100%), cancelaciones de golpes ligeros y gatillos del mando.
+
+## 0.5 — Let's Rock!
+Versión local: identidad gráfica arcade metal, inicio LET’S ROCK! y KO animados, pausa con lista de técnicas (P/Start), anillos de impacto, aura y estela de proyectiles, CPU con retardo de reacción y técnicas especiales. Conserva sprites y controles 0.4. Pruebas Chromium de regresión y presentación aprobadas, sin errores JS observados. Mando físico, balance, audio completo, migración a Phaser y animaciones exclusivas pendientes. El HTML y ZIP completos se entregaron por el chat; este repositorio aún contiene documentación y un módulo auxiliar, no el juego desplegable.
